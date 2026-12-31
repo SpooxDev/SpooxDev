@@ -1,7 +1,7 @@
 {
- "key": "f28ecbc9",
- "stars": 4,
- "contributions": 30,
+ "key": "acd7833a",
+ "stars": 5,
+ "contributions": 31,
  "repos": 6,
  "followers": 0,
  "languages": [
@@ -115,7 +115,7 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 4,
     "day": 31,
     "today": true
    },
@@ -142,7 +142,7 @@
    "url": "https://github.com/SpooxDev/SiteGuard",
    "text": "SiteGuard — консольный аудит защищённости сайта. Один Python-файл. Без установки. Без зависимостей. Проверяет TLS, заголовки, cookie, открытые служебные файлы, DNS и почтовую защиту. Показывает оценку 0–100 и план исправлений.",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "Python",
    "topics": []
   },
@@ -203,6 +203,15 @@
    "topics": []
   },
   {
+   "name": "SiteGuard",
+   "url": "https://github.com/SpooxDev/SiteGuard",
+   "text": "SiteGuard — консольный аудит защищённости сайта. Один Python-файл. Без установки. Без зависимостей. Проверяет TLS, заголовки, cookie, открытые служебные файлы, DNS и почтовую защиту. Показывает оценку 0–100 и план исправлений.",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
    "name": "Chess-Helper",
    "url": "https://github.com/SpooxDev/Chess-Helper",
    "text": "Best Chess Helper | Working Offline And Online By @spooxdev",
@@ -218,15 +227,6 @@
    "fork": false,
    "stars": 0,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "SiteGuard",
-   "url": "https://github.com/SpooxDev/SiteGuard",
-   "text": "SiteGuard — консольный аудит защищённости сайта. Один Python-файл. Без установки. Без зависимостей. Проверяет TLS, заголовки, cookie, открытые служебные файлы, DNS и почтовую защиту. Показывает оценку 0–100 и план исправлений.",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
    "topics": []
   }
  ]
