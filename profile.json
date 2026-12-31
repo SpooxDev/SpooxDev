@@ -1,8 +1,8 @@
 {
   "version": 1,
   "login": "SpooxDev",
-  "seed": "#3DAA6B",
-  "seedFromAvatar": false,
+  "seed": "#D3D9D9",
+  "seedFromAvatar": true,
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
