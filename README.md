@@ -8,9 +8,11 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/SpooxDev/Veloce-launcher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-veloce-launcher-dark.svg"><img src="assets/project-veloce-launcher-light.svg" width="49%" alt="Veloce-launcher"></picture></a>&nbsp;<a href="https://github.com/SpooxDev/AutoClickerPro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-autoclickerpro-dark.svg"><img src="assets/project-autoclickerpro-light.svg" width="49%" alt="AutoClickerPro"></picture></a>
+<a href="https://github.com/SpooxDev/Chess-Helper"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-chess-helper-dark.svg"><img src="assets/project-chess-helper-light.svg" width="49%" alt="Chess-Helper"></picture></a>&nbsp;<a href="https://github.com/SpooxDev/SiteGuard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-siteguard-dark.svg"><img src="assets/project-siteguard-light.svg" width="49%" alt="SiteGuard"></picture></a>
 
-<a href="https://github.com/SpooxDev/SpooxTools"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-spooxtools-dark.svg"><img src="assets/project-spooxtools-light.svg" width="49%" alt="SpooxTools"></picture></a>&nbsp;<a href="https://github.com/SpooxDev/Chess-Helper"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-chess-helper-dark.svg"><img src="assets/project-chess-helper-light.svg" width="49%" alt="Chess-Helper"></picture></a>
+<a href="https://github.com/SpooxDev/SpooxTools"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-spooxtools-dark.svg"><img src="assets/project-spooxtools-light.svg" width="49%" alt="SpooxTools"></picture></a>&nbsp;<a href="https://github.com/SpooxDev/AutoClickerPro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-autoclickerpro-dark.svg"><img src="assets/project-autoclickerpro-light.svg" width="49%" alt="AutoClickerPro"></picture></a>
+
+<a href="https://github.com/SpooxDev/Veloce-launcher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-veloce-launcher-dark.svg"><img src="assets/project-veloce-launcher-light.svg" width="49%" alt="Veloce-launcher"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
