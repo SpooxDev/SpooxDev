@@ -17,7 +17,10 @@
     "wave",
     "buttons"
   ],
-  "hidden": [],
+  "hidden": [
+    "stats",
+    "streak"
+  ],
   "hero": {
     "greeting": "Hi, I'm",
     "name": "",
@@ -43,12 +46,12 @@
         "label": "Developer and designer"
       },
       {
-        "icon": "code",
-        "label": "Mostly frontend"
-      },
-      {
         "icon": "palette",
         "label": "Into Material Design"
+      },
+      {
+        "icon": "school",
+        "label": "Python/c++/web developer"
       }
     ]
   },
@@ -69,6 +72,22 @@
           {
             "icon": "brand:python",
             "label": "Python"
+          },
+          {
+            "icon": "brand:cplusplusbuilder",
+            "label": "C++"
+          },
+          {
+            "icon": "brand:html5",
+            "label": "HTML"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
           }
         ]
       },
@@ -82,10 +101,6 @@
           {
             "icon": "brand:figma",
             "label": "Figma"
-          },
-          {
-            "icon": "brand:githubactions",
-            "label": "GitHub Actions"
           }
         ]
       }
@@ -94,7 +109,20 @@
   "projects": {
     "source": "pinned",
     "repos": [],
-    "overrides": {},
+    "overrides": {
+      "Chess-Helper": {
+        "shape": "flower"
+      },
+      "SpooxTools": {
+        "shape": "flower"
+      },
+      "AutoClickerPro": {
+        "shape": "flower"
+      },
+      "Veloce-launcher": {
+        "shape": "flower"
+      }
+    },
     "empty": "No description yet.",
     "fork": "Fork"
   },
@@ -119,27 +147,20 @@
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/"
-      },
-      {
-        "icon": "brand:discord",
-        "url": "https://discord.com/"
-      },
-      {
-        "icon": "brand:x",
-        "url": "https://x.com/"
+        "url": "https://t.me/Spooxydev"
       }
     ],
     "variant": "chip",
     "fill": "tonal",
-    "card": true
+    "card": true,
+    "shape": "soft"
   },
   "buttons": {
     "items": [
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://example.com",
+        "url": "spoox.edgeone.dev",
         "style": "filled"
       },
       {
@@ -148,6 +169,7 @@
         "url": "",
         "style": "tonal"
       }
-    ]
+    ],
+    "card": true
   }
 }
