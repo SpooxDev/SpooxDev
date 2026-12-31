@@ -1,36 +1,37 @@
 {
   "version": 1,
   "login": "SpooxDev",
-  "seed": "#F0F9FB",
-  "seedFromAvatar": true,
+  "seed": "#3DAA6B",
+  "seedFromAvatar": false,
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
   "order": [
     "hero",
     "socials",
-    "about",
-    "stack",
     "projects",
-    "stats",
-    "streak",
+    "stack",
     "wave",
-    "buttons"
+    "buttons",
+    "about",
+    "stats",
+    "streak"
   ],
   "hidden": [
+    "about",
     "stats",
     "streak"
   ],
   "hero": {
-    "greeting": "Hi, I'm",
+    "greeting": "Привет, я",
     "name": "",
-    "subtitle": "I build interfaces and small useful tools.",
+    "subtitle": "Делаю интерфейсы и небольшие полезные утилиты.",
     "typing": true,
-    "avatarShape": "cookie12",
+    "avatarShape": "sunny",
     "chips": [
       {
         "icon": "location_on",
-        "label": "Earth"
+        "label": "Земля"
       },
       {
         "icon": "code",
@@ -39,11 +40,11 @@
     ]
   },
   "about": {
-    "title": "About me",
+    "title": "Обо мне",
     "items": [
       {
         "icon": "person",
-        "label": "Developer and designer"
+        "label": "Разработчик и дизайнер"
       },
       {
         "icon": "palette",
@@ -56,7 +57,7 @@
     ]
   },
   "stack": {
-    "title": "Tech stack",
+    "title": "Стек",
     "groups": [
       {
         "title": "Main",
@@ -123,25 +124,25 @@
         "shape": "flower"
       }
     },
-    "empty": "No description yet.",
+    "empty": "Описания пока нет.",
     "fork": "Fork"
   },
   "stats": {
-    "title": "GitHub activity",
-    "stars": "Stars earned",
-    "contributions": "Contributions this year",
-    "repos": "Public repos",
-    "followers": "Followers",
-    "calendar": "Last 21 days",
-    "weekdays": "SMTWTFS",
-    "languages": "Languages across my repositories",
+    "title": "Активность на GitHub",
+    "stars": "Звёзд получено",
+    "contributions": "Вкладов за год",
+    "repos": "Публичных репо",
+    "followers": "Подписчиков",
+    "calendar": "Последние 21 день",
+    "weekdays": "ВПВСЧПС",
+    "languages": "Языки в моих репозиториях",
     "showLanguages": true
   },
   "streak": {
-    "title": "Streak",
-    "current": "Current streak",
-    "longest": "Longest this year",
-    "days": "days"
+    "title": "Серия",
+    "current": "Текущая серия",
+    "longest": "Рекорд за год",
+    "days": "дн."
   },
   "socials": {
     "items": [
@@ -159,13 +160,13 @@
     "items": [
       {
         "icon": "language",
-        "label": "My website",
+        "label": "Мой сайт",
         "url": "spoox.edgeone.dev",
         "style": "filled"
       },
       {
         "icon": "book_2",
-        "label": "All repositories",
+        "label": "Все репозитории",
         "url": "",
         "style": "tonal"
       }
