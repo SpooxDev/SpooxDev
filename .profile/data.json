@@ -1,21 +1,37 @@
 {
- "key": "f38cdba8",
- "stars": 6,
- "contributions": 42,
- "repos": 6,
+ "key": "c3441cc7",
+ "stars": 8,
+ "contributions": 45,
+ "repos": 7,
  "followers": 0,
  "languages": [
   [
+   "HTML",
+   881144
+  ],
+  [
    "Python",
-   286763
+   311001
+  ],
+  [
+   "C#",
+   190573
   ],
   [
    "Kotlin",
    169322
   ],
   [
-   "HTML",
-   120955
+   "JavaScript",
+   69183
+  ],
+  [
+   "CSS",
+   40696
+  ],
+  [
+   "C",
+   10092
   ]
  ],
  "days": [
@@ -125,15 +141,15 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 3,
     "day": 2,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 2,
-  "longest": 2
+  "current": 3,
+  "longest": 3
  },
  "pins": [
   {
@@ -180,6 +196,15 @@
    "stars": 2,
    "language": null,
    "topics": []
+  },
+  {
+   "name": "SpooxVPN",
+   "url": "https://github.com/SpooxDev/SpooxVPN",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
   }
  ],
  "all": [
@@ -189,6 +214,24 @@
    "text": "Veloce-launcher a new era of free open-source launchers",
    "fork": false,
    "stars": 2,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "SpooxVPN",
+   "url": "https://github.com/SpooxDev/SpooxVPN",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "SpooxDev",
+   "url": "https://github.com/SpooxDev/SpooxDev",
+   "text": "SpooxDev",
+   "fork": false,
+   "stars": 1,
    "language": null,
    "topics": []
   },
@@ -226,15 +269,6 @@
    "fork": false,
    "stars": 1,
    "language": "Kotlin",
-   "topics": []
-  },
-  {
-   "name": "SpooxDev",
-   "url": "https://github.com/SpooxDev/SpooxDev",
-   "text": "SpooxDev",
-   "fork": false,
-   "stars": 0,
-   "language": null,
    "topics": []
   }
  ]

@@ -8,7 +8,7 @@
 
 <a href="https://github.com/SpooxDev/SpooxTools"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-spooxtools-dark.svg"><img src="assets/project-spooxtools-light.svg" width="49%" alt="SpooxTools"></picture></a>&nbsp;<a href="https://github.com/SpooxDev/AutoClickerPro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-autoclickerpro-dark.svg"><img src="assets/project-autoclickerpro-light.svg" width="49%" alt="AutoClickerPro"></picture></a>
 
-<a href="https://github.com/SpooxDev/Veloce-launcher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-veloce-launcher-dark.svg"><img src="assets/project-veloce-launcher-light.svg" width="49%" alt="Veloce-launcher"></picture></a>
+<a href="https://github.com/SpooxDev/Veloce-launcher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-veloce-launcher-dark.svg"><img src="assets/project-veloce-launcher-light.svg" width="49%" alt="Veloce-launcher"></picture></a>&nbsp;<a href="https://github.com/SpooxDev/SpooxVPN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-spooxvpn-dark.svg"><img src="assets/project-spooxvpn-light.svg" width="49%" alt="SpooxVPN"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Стек"></picture>
 
